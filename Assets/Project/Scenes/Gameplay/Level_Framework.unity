@@ -28293,6 +28293,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7009393424109324596, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_Name
       value: Enemy-Mage Variant [Edit] (3)
@@ -47980,6 +47990,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7009393424109324596, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_Name
       value: Enemy-Mage Variant [Edit] (6)
@@ -48752,6 +48772,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1017109649772065251, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7009393424109324596, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
@@ -54990,6 +55020,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2357333619846787646, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
       propertyPath: viewDistance
       value: 12
@@ -58644,6 +58684,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1017109649772065251, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7009393424109324596, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
@@ -67088,6 +67138,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7009393424109324596, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_Name
       value: Enemy-Mage Variant [Edit] (5)
@@ -71462,6 +71522,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7009393424109324596, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_Name
       value: Enemy-Mage Variant [Edit] (7)
@@ -71484,6 +71554,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2357333619846787646, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
       propertyPath: viewDistance
       value: 12
@@ -103010,6 +103090,20 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[1,null,2,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: '_serializedExposedParameters.Array.data[1]._references.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1990038693}
     - target: {fileID: 1897657458180390847, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.3
@@ -107265,6 +107359,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1017109649772065251, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5782139430780245383, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
@@ -126047,6 +126151,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3798786593053121219, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7009393424109324596, guid: 55d158171ca79a84190e17b6ca6eb40d, type: 3}
       propertyPath: m_Name
       value: Enemy-Mage Variant [Edit] (2)
@@ -141703,6 +141817,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._json
+      value: '{"_targetVariableID":"e1d1ec88-5ebd-4b0f-ab87-8953d78396cd","_value":[null,null,null,null],"$type":"NodeCanvas.Framework.ExposedParameter`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject,
+        UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],
+        mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]"}'
+      objectReference: {fileID: 0}
+    - target: {fileID: 427310737448745215, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+      propertyPath: _serializedExposedParameters.Array.data[1]._references.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2357333619846787646, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
       propertyPath: viewDistance
       value: 12
@@ -167204,6 +167328,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1990038693 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2161726858519101956, guid: db10eca41c5dd0f41aab8f9282f8b3eb, type: 3}
+  m_PrefabInstance: {fileID: 1275829370}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1990377326
 GameObject:
   m_ObjectHideFlags: 0
